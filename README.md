@@ -1,6 +1,6 @@
 # CelebA Face Generation using Deep Convolutional GAN (DCGAN)
 
-BSc Academic Project - CSE 465 Deep Learning, 2019
+BSc Academic Project - CSE 465 Pattern Recognition and Neural Network, 2020
 
 A PyTorch implementation of a Deep Convolutional Generative Adversarial Network trained on the CelebA dataset to synthesize photorealistic human face images.
 
